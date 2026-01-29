@@ -27,4 +27,6 @@ GidsPro is designed to improve mentorship programs by automating routine tasks, 
 - Role-based access for administrators, mentors, and mentees.
 - Support for advanced analytics and reporting.
 
+  Thank You
+
 
